@@ -1,4 +1,32 @@
-# Hi, I'm Md. Mostafijur Rahman 👋
+<h1 align="center">Hi, I'm Md. Mostafijur Rahman 👋</h1>
+
+---
+
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=500&lines=Full+Stack+Software+Engineer;PHP+%26+Laravel+Developer;Vue.js+%7C+React.js+Developer;ERP+%26+SaaS+Specialist">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=500&lines=Full+Stack+Software+Engineer;PHP+%26+Laravel+Developer;Vue.js+%7C+React.js+Developer;ERP+%26+SaaS+Specialist" alt="Typing SVG">
+  </a>
+</p>
+
+<h3 align="center">Full Stack Software Engineer | PHP &amp; Laravel | Vue.js &amp; React.js | ERP &amp; SaaS Developer</h3>
+
+<p align="center">
+  <a href="https://github.com/mostafijcoder15?tab=followers">
+    <img src="https://img.shields.io/github/followers/mostafijcoder15?style=flat-square" alt="GitHub Followers">
+  </a>
+  <a href="https://www.linkedin.com/in/md-mostafijur-rahman-889366121/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Connect">
+  </a>
+  <a href="mailto:YOUR-EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-YOUR-EMAIL@gmail.com-0077B5?style=flat-square&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="YOUR-CV-LINK" target="_blank">
+    <img src="https://img.shields.io/badge/My_CV-View_Resume-E62117?style=flat-square&logo=googledrive&logoColor=white" alt="My CV">
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=mostafijcoder15&label=Profile+Views&color=blue&style=flat-square" alt="Profile Views">
+  <br>
+  <img src="https://img.shields.io/badge/Open_to_Work-Laravel_%7C_Vue.js_%7C_React_%7C_Remote-4CC31A?style=flat-square&logo=github&logoColor=white" alt="Open to Work">
+</p>
 
 ### Full Stack Software Engineer | PHP & Laravel | Vue.js | React.js
 
