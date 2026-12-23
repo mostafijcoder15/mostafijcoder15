@@ -2,6 +2,7 @@
 
 ### Full Stack Software Engineer | PHP & Laravel | Vue.js | React.js
 
+
 💻 Passionate Software Engineer with 8+ years of experience building scalable, secure, and maintainable web applications.
 
 ## 👨‍💻 About Me
@@ -17,13 +18,12 @@ I enjoy solving complex problems, writing clean and maintainable code, and build
 - 🌱 Continuously learning Node.js and modern web technologies.
 - 🧠 Interested in Clean Code, SOLID Principles & Design Patterns.
 - 🤝 Open to Full-Time Opportunities, Remote Work & Collaboration.
-- 📍 Dhaka, Bangladesh.
+- 📍 Dhaka, Bangladesh. 
 
+ 
+## 💻 Most Used Languages
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mostafijcoder15&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mostafijcoder15&layout=compact&theme=tokyonight)
 
 
 ## 🛠️ Technical Skills
