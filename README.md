@@ -21,7 +21,7 @@
 </a>
 
   
-<a href="https://drive.google.com/file/d/1uy_StMKPhNeHt0815-yB5xdhHvm5Ju20/view?usp=sharing" target="_blank">
+<a href="https://drive.google.com/file/d/1WKo3tROgAb7pvQfRF1xCWhYLlo2aHqUI/view?usp=sharing" target="_blank">
   <img src="https://img.shields.io/badge/My_CV-View_Resume-E62117?style=flat-square&logo=googledrive&logoColor=white" alt="My CV">
 </a>
 
