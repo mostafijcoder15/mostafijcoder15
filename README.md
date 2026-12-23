@@ -72,3 +72,26 @@ I enjoy solving complex problems, writing clean and maintainable code, and build
 ---
 
 ⭐ Thanks for visiting my GitHub profile!
+
+
+---
+
+## 📊 GitHub Overview
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mostafijcoder15&show_icons=true&theme=tokyonight&include_all_commits=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafijcoder15&layout=compact&theme=tokyonight" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mostafijcoder15&theme=tokyonight" />
+</p>
+
+## 📈 Contribution Graph
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mostafijcoder15&theme=tokyo-night)
+
+---
+
