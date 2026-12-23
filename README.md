@@ -26,10 +26,7 @@
   <img src="https://komarev.com/ghpvc/?username=mostafijcoder15&label=Profile+Views&color=blue&style=flat-square" alt="Profile Views">
   <br>
   <img src="https://img.shields.io/badge/Open_to_Work-Laravel_%7C_Vue.js_%7C_React_%7C_Remote-4CC31A?style=flat-square&logo=github&logoColor=white" alt="Open to Work">
-</p>
-
-### Full Stack Software Engineer | PHP & Laravel | Vue.js | React.js
-
+</p> 
 
 💻 Passionate Software Engineer with 8+ years of experience building scalable, secure, and maintainable web applications.
 
