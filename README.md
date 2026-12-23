@@ -12,7 +12,7 @@
   <a href="https://github.com/mostafijcoder15?tab=followers">
     <img src="https://img.shields.io/github/followers/mostafijcoder15?style=flat-square" alt="GitHub Followers">
   </a>
-  <a href="https://www.linkedin.com/in/md-mostafijur-rahman-889366121/" target="_blank">
+  <a href="https://www.linkedin.com/in/md-mostafijur-rahman-889366121" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Connect">
   </a>
   
