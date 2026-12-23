@@ -1,6 +1,4 @@
-<h1 align="center">Hi, I'm Md. Mostafijur Rahman 👋</h1>
-
----
+<h1 align="center">Hi, I'm Md. Mostafijur Rahman 👋</h1> 
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=500&lines=Full+Stack+Software+Engineer;PHP+%26+Laravel+Developer;Vue.js+%7C+React.js+Developer;ERP+%26+SaaS+Specialist">
