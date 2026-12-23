@@ -19,6 +19,13 @@ I enjoy solving complex problems, writing clean and maintainable code, and build
 - 🤝 Open to Full-Time Opportunities, Remote Work & Collaboration.
 - 📍 Dhaka, Bangladesh.
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mostafijcoder15&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+
+
+
 ## 🛠️ Technical Skills
 
 **Backend Development**
