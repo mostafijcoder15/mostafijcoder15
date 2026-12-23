@@ -66,7 +66,7 @@ I enjoy solving complex problems, writing clean and maintainable code, and build
 ## 🤝 Connect With Me
 
 - GitHub: [@mostafijcoder15](https://github.com/mostafijcoder15)
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: [Your LinkedIn Profile](www.linkedin.com/in/md-mostafijur-rahman-889366121)
 - Portfolio: [Your Portfolio](YOUR_PORTFOLIO_URL)
 
 ---
