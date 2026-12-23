@@ -6,7 +6,7 @@
   </a>
 </p>
 
-<h3 align="center">Full Stack Software Engineer | PHP &amp; Laravel | Vue.js &amp; React.js | ERP &amp; SaaS Developer</h3>
+<h3 align="center">Senior Full Stack Software Engineer | PHP & Laravel | Vue.js | React.js | ERP & SaaS Solutions</h3>
 
 <p align="center">
   <a href="https://github.com/mostafijcoder15?tab=followers">
