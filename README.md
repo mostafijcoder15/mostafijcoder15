@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Email-YOUR-EMAIL@gmail.com-0077B5?style=flat-square&logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="YOUR-CV-LINK" target="_blank">
-    <img src="https://img.shields.io/badge/My_CV-View_Resume-E62117?style=flat-square&logo=googledrive&logoColor=white" alt="My CV">
+    <img src="[https://img.shields.io/badge/My_CV-View_Resume-E62117?style=flat-square&logo=googledrive&logoColor=white](https://drive.google.com/file/d/1uy_StMKPhNeHt0815-yB5xdhHvm5Ju20/view?usp=sharing)" alt="My CV">
   </a>
   <img src="https://komarev.com/ghpvc/?username=mostafijcoder15&label=Profile+Views&color=blue&style=flat-square" alt="Profile Views">
   <br>
