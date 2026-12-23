@@ -87,10 +87,7 @@ I enjoy solving complex problems, writing clean and maintainable code, and build
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mostafijcoder15&theme=tokyonight" />
-</p>
-
-## 📈 Contribution Graph
-
+</p> 
 
 ## 📈 Contribution Graph
 
