@@ -18,12 +18,7 @@ I enjoy solving complex problems, writing clean and maintainable code, and build
 - 🌱 Continuously learning Node.js and modern web technologies.
 - 🧠 Interested in Clean Code, SOLID Principles & Design Patterns.
 - 🤝 Open to Full-Time Opportunities, Remote Work & Collaboration.
-- 📍 Dhaka, Bangladesh. 
-
- 
-## 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mostafijcoder15&layout=compact&theme=tokyonight)
+- 📍 Dhaka, Bangladesh.  
 
 
 ## 🛠️ Technical Skills
@@ -85,8 +80,10 @@ I enjoy solving complex problems, writing clean and maintainable code, and build
 
 ## 📊 GitHub Overview
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mostafijcoder15&show_icons=true&theme=tokyonight&include_all_commits=true" />
+<p align="center"> 
+
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=mostafijcoder15&show_icons=true&theme=tokyonight&include_all_commits=true" />
+
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafijcoder15&layout=compact&theme=tokyonight" />
 </p>
 
